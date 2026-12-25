@@ -17,13 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate github-contribution-grid-snake.svg
+      - name: Generate copper & obsidian contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#1f6feb
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#58a6ff
+            dist/github-contribution-grid-snake.svg?color_snake=#9A6F08&color_dots=#ECEAE2,#E8D7AD,#D8B45E,#B8860B,#7A5806
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#E0B857&color_dots=#1A1A1E,#423415,#6E5317,#A87B14,#E0B857
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v5
