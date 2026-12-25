@@ -16,11 +16,12 @@
 
 <br/>
 
-<!-- Quick Links & Live View Counter -->
+<!-- Quick Links & Live Counters -->
 <a href="https://gw-studio.vercel.app"><img src="https://img.shields.io/badge/GW_Studio-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="GW Studio" /></a>
 <a href="https://www.linkedin.com/in/sahyog-giri-2a293444a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:girisahyog06@gmail.com"><img src="https://img.shields.io/badge/Email-girisahyog06%40gmail.com-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=Gwslayer&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/Open_to-Internships_%26_Freelance-238636?style=for-the-badge" alt="Open to Internships and Freelance" />
+<img src="https://komarev.com/ghpvc/?username=Gwslayer&label=Views&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -28,26 +29,71 @@
 
 ### About Me
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
 I'm **Sahyog Giri** — a Computer Engineering student in **Ahmedabad, Gujarat** building full-stack web products and practical developer tools from scratch.
 
 I care about the parts that hold up outside a demo: clean relational schemas, hardened APIs, fast responsive interfaces, and honest error handling.
 
-- Currently leading architecture & database design on **FlowWatch** (5-person team · `MySQL 8`, `Next.js`, `PHP 8`)
-- Shipped **OS-Sim** — an interactive Operating Systems simulator & autograder with a streaming AI tutor
-- Running **GW Studio** — independent high-performance websites for local businesses & launches
-- Open to **internships**, **freelance web architecture**, and **serious engineering collaborations**
+- Leading architecture & DB design on **FlowWatch** (5-person team)
+- Shipped **OS-Sim** — interactive OS simulator, autograder & AI tutor
+- Building bespoke local-business sites through **GW Studio**
+- Available for **internships (Apr–Jun 2027)** & freelance web builds
+
+</td>
+<td width="40%" valign="top">
+
+```yaml
+name: Sahyog Giri
+handle: "@Gwslayer"
+location: Ahmedabad, India (IST)
+education: Computer Engineering · Sem 4
+university: LJ University
+focus:
+  - Full-Stack Web Apps
+  - Relational DB Design
+  - API & Auth Security
+building: FlowWatch · OS-Sim · GW Studio
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
 ### Featured Work
 
-| Project | Status & Links | What It Does | Stack |
+| Project | Status & Links | Overview | Stack |
 | :--- | :--- | :--- | :--- |
-| **OS-Sim** | [Live App](https://os-sim-six.vercel.app) | Interactive OS workbench (CPU scheduling, paging, Banker's Algorithm, RAG deadlock detection) with a context-bounded streaming AI tutor, anti-cheat autograder, and hardened auth/billing APIs. | `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Prisma` |
-| **FlowWatch** | *In Progress · Team of 5* | Critical-flow monitoring & outage observability platform. Leading architecture and a 13-table MySQL 8 schema (`SKIP LOCKED` queues, 3-strike/2-pass recovery triggers, read-only PHP 8 views) plus PR security reviews. | `MySQL 8` `Next.js` `TypeScript` `PHP 8` |
-| **GW Studio** | [Live Site](https://gw-studio.vercel.app) | Independent web studio showcase with Three.js visuals, smooth scrolling, PWA packaging, and Resend email routing. | `Next.js` `React` `TypeScript` `Three.js` `Tailwind` |
-| **Ananta Kitchen** | [Live Site](https://ananta-kitchen.vercel.app) | Multi-page client web platform built for a local Ahmedabad business with performance-first layout and responsive UI. | `Next.js` `TypeScript` `Tailwind` |
-| **Lumina Roasters** | [Live App](https://lumina-roasters.vercel.app) · [Source](https://github.com/Gwslayer/lumina-roasters) | Specialty coffee roastery web app with offline PWA support, Web3Forms reservations, theme-aware map styling, and Lighthouse-optimized assets. | `Vite` `JavaScript` `CSS3` `PWA` |
+| **OS-Sim** | [![Live](https://img.shields.io/badge/Live_App-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)](https://os-sim-six.vercel.app) | Interactive OS workbench (CPU scheduling, paging, Banker's Algorithm, RAG deadlock detection) with a context-bounded streaming AI tutor, anti-cheat autograder, and hardened auth/billing APIs. | `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Prisma` |
+| **FlowWatch** | ![In Progress](https://img.shields.io/badge/In_Progress-Team_of_5-1F6FEB?style=flat-square) | Critical-flow monitoring & outage observability platform. Leading architecture and a 13-table MySQL 8 schema (`SKIP LOCKED` queues, 3-strike/2-pass recovery triggers, read-only PHP 8 views) plus PR security reviews. | `MySQL 8` `Next.js` `TypeScript` `PHP 8` |
+| **GW Studio** | [![Live](https://img.shields.io/badge/Live_Site-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)](https://gw-studio.vercel.app) | Independent web studio showcase with Three.js visuals, smooth scrolling, PWA packaging, and Resend email routing. | `Next.js` `React` `TypeScript` `Three.js` `Tailwind` |
+| **Ananta Kitchen** | [![Live](https://img.shields.io/badge/Live_Site-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)](https://ananta-kitchen.vercel.app) | Multi-page client web platform built for a local Ahmedabad business with performance-first layout and responsive UI. | `Next.js` `TypeScript` `Tailwind` `Framer Motion` |
+| **Lumina Roasters** | [![Live](https://img.shields.io/badge/Live_App-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)](https://lumina-roasters.vercel.app)<br/>[![Repo](https://img.shields.io/badge/Source-Public_Repo-238636?style=flat-square&logo=github&logoColor=white)](https://github.com/Gwslayer/lumina-roasters) | Specialty coffee roastery web app with offline PWA support, Web3Forms reservations, theme-aware map styling, and Lighthouse-optimized assets. | `Vite` `JavaScript` `CSS3` `PWA` |
+
+<div align="center">
+
+<a href="https://github.com/Gwslayer/lumina-roasters">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Gwslayer&repo=lumina-roasters&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Gwslayer&repo=lumina-roasters&hide_border=true&bg_color=ffffff&title_color=1d4ed8&icon_color=1d4ed8&text_color=24292f" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gwslayer&repo=lumina-roasters&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Lumina Roasters repo card" />
+  </picture>
+</a>
+
+</div>
+
+<details>
+<summary><b>How I engineer systems</b></summary>
+
+- **Data & Concurrency:** Proper relational constraints, `SELECT ... FOR UPDATE SKIP LOCKED` job queues, lease tokens, and least-privilege read-only views for public surfaces.
+- **Security by Default:** Strict SSRF guards (blocking private/mapped IPv6 ranges), signed sessions, RBAC/IDOR checks, and PR-level security reviews before merge.
+- **Frontend Craft:** Fast initial loads, optimized assets, offline-capable PWAs, and clean responsive motion that stays smooth on mid-range mobile devices.
+
+</details>
 
 ---
 
@@ -111,7 +157,7 @@ I care about the parts that hold up outside a demo: clean relational schemas, ha
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gwslayer&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages (Public Repos)" />
 </picture>
 
-<sub>*Note: Stats cards reflect public repository activity; active TypeScript, MySQL 8, FastAPI, and PHP 8 work also lives in private repos.*</sub>
+<sub>*Stats cards reflect public repository activity; active TypeScript, MySQL 8, FastAPI, and PHP 8 work also lives in private repos.*</sub>
 
 </div>
 
